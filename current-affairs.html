@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Current Affairs - Indian Foreign Policy</title>
+    <meta name="description" content="Latest developments in Indian foreign policy — G20, global diplomacy, and strategic updates till 2026.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <div id="scroll-progress"></div>
+    <div id="loader"><div class="loader-chakra"></div><p class="loader-text">Loading...</p></div>
+    <nav class="navbar">
+        <a href="index.html" class="nav-brand"><div class="brand-icon">IFP</div><span>Indian Foreign Policy</span></a>
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Home</a><a href="overview.html">Overview</a><a href="evolution.html">Evolution</a><a href="timeline.html">Timeline</a><a href="principles.html">Principles</a>
+            <div class="nav-dropdown"><a href="#">Relations <i class="fas fa-chevron-down" style="font-size:0.7rem;margin-left:4px"></i></a><div class="dropdown-menu"><a href="india-usa.html">India–USA</a><a href="india-china.html">India–China</a><a href="india-russia.html">India–Russia</a><a href="india-neighbourhood.html">Neighbourhood</a></div></div>
+            <a href="global-organizations.html">Organizations</a><a href="world-map.html">World Map</a>
+            <div class="nav-dropdown"><a href="#" class="active">More <i class="fas fa-chevron-down" style="font-size:0.7rem;margin-left:4px"></i></a><div class="dropdown-menu"><a href="personalities.html">Personalities</a><a href="case-studies.html">Case Studies</a><a href="current-affairs.html" class="active">Current Affairs</a><a href="references.html">References</a></div></div>
+        </div>
+        <div style="display:flex;align-items:center;gap:12px"><button class="theme-toggle" onclick="toggleTheme()"><i class="fas fa-moon"></i></button><button class="hamburger" onclick="toggleMobile()"><span></span><span></span><span></span></button></div>
+    </nav>
+
+    <div class="page-header">
+        <div class="breadcrumb"><a href="index.html">Home</a> / <span>Current Affairs</span></div>
+        <h1><i class="fas fa-newspaper"></i> Current Affairs</h1>
+        <p>Latest developments in India's foreign policy landscape (Updated: 2026)</p>
+    </div>
+
+    <section class="section">
+        <!-- Filter Tabs -->
+        <div class="tab-group animate-fadeup">
+            <div class="tabs" style="justify-content:center">
+                <button class="tab-btn active" data-tab="tab-all">All Updates</button>
+                <button class="tab-btn" data-tab="tab-2025">2025–2026</button>
+                <button class="tab-btn" data-tab="tab-2023">2023–2024</button>
+            </div>
+
+            <div class="tab-content active" id="tab-all">
+                <div class="grid-2">
+                    <div class="news-card animate-fadeup">
+                        <div class="news-img" style="background:linear-gradient(135deg,#FF9933,#ff7b00)"><i class="fas fa-globe" style="font-size:3rem"></i></div>
+                        <div class="news-body">
+                            <div class="news-date">2025–2026</div>
+                            <h3>India's Expanding Global South Leadership</h3>
+                            <p>India continues to champion the Voice of the Global South initiative, hosting multiple summits to amplify developing nations' concerns on climate finance, debt restructuring, and digital access. India's presidency of key multilateral groupings has solidified its role as a bridge between developed and developing worlds.</p>
+                        </div>
+                    </div>
+                    <div class="news-card animate-fadeup">
+                        <div class="news-img" style="background:linear-gradient(135deg,#138808,#0fa000)"><i class="fas fa-microchip" style="font-size:3rem"></i></div>
+                        <div class="news-body">
+                            <div class="news-date">2025</div>
+                            <h3>India-US Technology & Defense Deepening</h3>
+                            <p>The iCET (Initiative on Critical and Emerging Technology) continues to expand with collaborations in semiconductors, AI, quantum computing, and space. India's defense manufacturing sector has attracted significant US investment, with GE jet engine co-production moving forward.</p>
+                        </div>
+                    </div>
+                    <div class="news-card animate-fadeup">
+                        <div class="news-img" style="background:linear-gradient(135deg,#e74c3c,#c0392b)"><i class="fas fa-mountain" style="font-size:3rem"></i></div>
+                        <div class="news-body">
+                            <div class="news-date">2024–2025</div>
+                            <h3>India-China Border Disengagement</h3>
+                            <p>India and China achieved a significant disengagement agreement at key friction points along the Line of Actual Control in late 2024. While border patrols have resumed in some areas, the broader trust deficit and strategic rivalry continue. Military-level talks remain ongoing.</p>
+                        </div>
+                    </div>
+                    <div class="news-card animate-fadeup">
+                        <div class="news-img" style="background:linear-gradient(135deg,#0f3460,#16213e)"><i class="fas fa-crown" style="font-size:3rem"></i></div>
+                        <div class="news-body">
+                            <div class="news-date">2023</div>
+                            <h3>India's G20 Presidency Success</h3>
+                            <p>India's G20 presidency was a landmark diplomatic achievement. The New Delhi Leaders' Declaration was adopted by consensus despite geopolitical divisions. Key outcomes included African Union's permanent membership, IMEC corridor announcement, and Digital Public Infrastructure framework.</p>
+                        </div>
+                    </div>
+                    <div class="news-card animate-fadeup">
+                        <div class="news-img" style="background:linear-gradient(135deg,#6c5ce7,#a29bfe)"><i class="fas fa-satellite" style="font-size:3rem"></i></div>
+                        <div class="news-body">
+                            <div class="news-date">2025</div>
+                            <h3>India's Space Diplomacy</h3>
+                            <p>Following the successful Chandrayaan-3 moon landing (2023), India has expanded space cooperation globally. Signing the Artemis Accords, advancing NISAR with NASA, and offering satellite services to developing nations have become new pillars of Indian diplomacy.</p>
+                        </div>
+                    </div>
+                    <div class="news-card animate-fadeup">
+                        <div class="news-img" style="background:linear-gradient(135deg,#00b894,#00cec9)"><i class="fas fa-ship" style="font-size:3rem"></i></div>
+                        <div class="news-body">
+                            <div class="news-date">2024–2026</div>
+                            <h3>Indo-Pacific & QUAD Evolution</h3>
+                            <p>The QUAD (India, US, Japan, Australia) continues to evolve with focus on maritime security, supply chain resilience, vaccine cooperation, and emerging technology. India actively participates while maintaining strategic autonomy and balanced relationships.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-content" id="tab-2025">
+                <div class="grid-2">
+                    <div class="news-card animate-fadeup">
+                        <div class="news-img" style="background:var(--gradient-saffron)"><i class="fas fa-globe" style="font-size:3rem"></i></div>
+                        <div class="news-body">
+                            <div class="news-date">2025–2026</div>
+                            <h3>Global South Leadership</h3>
+                            <p>India continues Voice of Global South summits, championing climate finance, debt restructuring, and digital access for developing nations.</p>
+                        </div>
+                    </div>
+                    <div class="news-card animate-fadeup">
+                        <div class="news-img" style="background:var(--gradient-green)"><i class="fas fa-microchip" style="font-size:3rem"></i></div>
+                        <div class="news-body">
+                            <div class="news-date">2025</div>
+                            <h3>iCET & Defense Tech</h3>
+                            <p>Semiconductor and AI collaborations with the US expand. GE jet engine co-production advances India's defense manufacturing capabilities.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-content" id="tab-2023">
+                <div class="grid-2">
+                    <div class="news-card animate-fadeup">
+                        <div class="news-img" style="background:linear-gradient(135deg,#0f3460,#16213e)"><i class="fas fa-crown" style="font-size:3rem"></i></div>
+                        <div class="news-body">
+                            <div class="news-date">2023</div>
+                            <h3>G20 Presidency</h3>
+                            <p>India's historic G20 presidency — New Delhi Declaration, African Union inclusion, IMEC corridor, and Digital Public Infrastructure showcased.</p>
+                        </div>
+                    </div>
+                    <div class="news-card animate-fadeup">
+                        <div class="news-img" style="background:linear-gradient(135deg,#e74c3c,#c0392b)"><i class="fas fa-mountain" style="font-size:3rem"></i></div>
+                        <div class="news-body">
+                            <div class="news-date">2024</div>
+                            <h3>LAC Disengagement</h3>
+                            <p>India-China border disengagement at key friction points. Patrolling resumes in some areas though trust deficit persists.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="tricolor-strip"></div>
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-col"><h4>About</h4><p style="opacity:0.7;font-size:0.9rem">Academic resource on India's foreign policy.</p></div>
+            <div class="footer-col"><h4>Quick Links</h4><a href="overview.html">Overview</a><a href="evolution.html">Evolution</a><a href="timeline.html">Timeline</a><a href="principles.html">Principles</a></div>
+            <div class="footer-col"><h4>Relations</h4><a href="india-usa.html">India–USA</a><a href="india-china.html">India–China</a><a href="india-russia.html">India–Russia</a><a href="india-neighbourhood.html">Neighbourhood</a></div>
+            <div class="footer-col"><h4>Resources</h4><a href="personalities.html">Personalities</a><a href="case-studies.html">Case Studies</a><a href="current-affairs.html">Current Affairs</a><a href="references.html">References</a></div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2026 Indian Foreign Policy: Principles & Global Relations.</p></div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>

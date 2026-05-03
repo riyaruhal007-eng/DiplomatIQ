@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indian Foreign Policy: Principles & Global Relations</title>
+    <meta name="description" content="Explore India's foreign policy principles, diplomatic relations, and role in global affairs from 1947 to present day.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <!-- Scroll Progress -->
+    <div id="scroll-progress"></div>
+
+    <!-- Loader -->
+    <div id="loader">
+        <div class="loader-chakra"></div>
+        <p class="loader-text">Loading...</p>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="nav-brand">
+            <div class="brand-icon">IFP</div>
+            <span>Indian Foreign Policy</span>
+        </a>
+        <div class="nav-links" id="navLinks">
+            <a href="index.html" class="active">Home</a>
+            <a href="overview.html">Overview</a>
+            <a href="evolution.html">Evolution</a>
+            <a href="timeline.html">Timeline</a>
+            <a href="principles.html">Principles</a>
+            <div class="nav-dropdown">
+                <a href="#">Relations <i class="fas fa-chevron-down" style="font-size:0.7rem;margin-left:4px"></i></a>
+                <div class="dropdown-menu">
+                    <a href="india-usa.html"><i class="fas fa-flag-usa"></i> India–USA</a>
+                    <a href="india-china.html">🇨🇳 India–China</a>
+                    <a href="india-russia.html">🇷🇺 India–Russia</a>
+                    <a href="india-neighbourhood.html">🌏 Neighbourhood</a>
+                </div>
+            </div>
+            <a href="global-organizations.html">Organizations</a>
+            <a href="world-map.html">World Map</a>
+            <div class="nav-dropdown">
+                <a href="#">More <i class="fas fa-chevron-down" style="font-size:0.7rem;margin-left:4px"></i></a>
+                <div class="dropdown-menu">
+                    <a href="personalities.html"><i class="fas fa-users"></i> Personalities</a>
+                    <a href="case-studies.html"><i class="fas fa-book"></i> Case Studies</a>
+                    <a href="current-affairs.html"><i class="fas fa-newspaper"></i> Current Affairs</a>
+                    <a href="references.html"><i class="fas fa-bookmark"></i> References</a>
+                </div>
+            </div>
+        </div>
+        <div style="display:flex;align-items:center;gap:12px">
+            <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme"><i class="fas fa-moon"></i></button>
+            <button class="hamburger" onclick="toggleMobile()" aria-label="Menu"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="floating-element" style="width:300px;height:300px;background:var(--saffron);top:10%;left:-5%;animation-delay:0s"></div>
+        <div class="floating-element" style="width:200px;height:200px;background:var(--green-india);bottom:10%;right:-3%;animation-delay:2s"></div>
+        <div class="floating-element" style="width:150px;height:150px;background:var(--chakra-blue);top:50%;right:20%;animation-delay:4s"></div>
+        <div class="hero-content">
+            <div class="hero-badge"><i class="fas fa-globe-asia"></i> Exploring India's Diplomatic Legacy</div>
+            <h1>Indian Foreign Policy:<br><span class="highlight">Principles & Global Relations</span></h1>
+            <p>Discover India's journey from a newly independent nation to a rising global power — its principles, partnerships, challenges, and vision for the world.</p>
+            <div class="hero-buttons">
+                <a href="overview.html" class="btn btn-primary"><i class="fas fa-arrow-right"></i> Explore Overview</a>
+                <a href="timeline.html" class="btn btn-outline"><i class="fas fa-clock"></i> View Timeline</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Stats -->
+    <section class="section">
+        <div class="stats-row animate-fadeup">
+            <div class="stat-item">
+                <div class="stat-number" data-count="77" data-suffix="+">0</div>
+                <div class="stat-label">Years of Diplomacy</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" data-count="193" data-suffix="">0</div>
+                <div class="stat-label">Diplomatic Relations</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" data-count="52" data-suffix="">0</div>
+                <div class="stat-label">Embassies Worldwide</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" data-count="15" data-suffix="+">0</div>
+                <div class="stat-label">Major Alliances</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Pillars -->
+    <section class="section">
+        <div class="section-header animate-fadeup">
+            <div class="section-badge">Core Pillars</div>
+            <h2>Foundations of Indian Diplomacy</h2>
+            <p>The guiding principles that shape India's engagement with the world</p>
+            <div class="tricolor-line"></div>
+        </div>
+        <div class="grid-3">
+            <div class="card animate-fadeup">
+                <div class="card-icon"><i class="fas fa-handshake"></i></div>
+                <h3>Panchsheel</h3>
+                <p>The Five Principles of Peaceful Coexistence — mutual respect for sovereignty, non-aggression, non-interference, equality, and peaceful coexistence.</p>
+            </div>
+            <div class="card animate-fadeup">
+                <div class="card-icon" style="background:rgba(19,136,8,0.1);color:var(--green-india)"><i class="fas fa-balance-scale"></i></div>
+                <h3>Non-Aligned Movement</h3>
+                <p>India's commitment to strategic autonomy during the Cold War, refusing to align with either superpower bloc while maintaining independent foreign policy.</p>
+            </div>
+            <div class="card animate-fadeup">
+                <div class="card-icon" style="background:rgba(0,0,128,0.1);color:var(--navy)"><i class="fas fa-globe"></i></div>
+                <h3>Vasudhaiva Kutumbakam</h3>
+                <p>"The World is One Family" — India's ancient philosophy of universal brotherhood, now central to its modern diplomatic outreach and G20 presidency theme.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Sections -->
+    <section class="section">
+        <div class="section-header animate-fadeup">
+            <div class="section-badge">Explore</div>
+            <h2>Navigate Through Topics</h2>
+            <p>Dive deep into India's foreign policy landscape</p>
+            <div class="tricolor-line"></div>
+        </div>
+        <div class="grid-4">
+            <a href="evolution.html" class="card animate-fadeup" style="text-decoration:none">
+                <div class="card-icon"><i class="fas fa-history"></i></div>
+                <h3>Evolution</h3>
+                <p>From Nehru to Modi — how India's foreign policy transformed.</p>
+            </a>
+            <a href="global-organizations.html" class="card animate-fadeup" style="text-decoration:none">
+                <div class="card-icon" style="background:rgba(19,136,8,0.1);color:var(--green-india)"><i class="fas fa-landmark"></i></div>
+                <h3>Global Organizations</h3>
+                <p>India's role in UN, BRICS, G20, SAARC, and SCO.</p>
+            </a>
+            <a href="world-map.html" class="card animate-fadeup" style="text-decoration:none">
+                <div class="card-icon" style="background:rgba(0,0,128,0.1);color:var(--navy)"><i class="fas fa-map-marked-alt"></i></div>
+                <h3>World Map</h3>
+                <p>Interactive map of India's global diplomatic network.</p>
+            </a>
+            <a href="case-studies.html" class="card animate-fadeup" style="text-decoration:none">
+                <div class="card-icon" style="background:rgba(255,153,51,0.1);color:var(--saffron)"><i class="fas fa-book-open"></i></div>
+                <h3>Case Studies</h3>
+                <p>Wars, nuclear tests, standoffs — detailed analysis.</p>
+            </a>
+        </div>
+    </section>
+
+    <!-- Bilateral Relations Preview -->
+    <section class="section">
+        <div class="section-header animate-fadeup">
+            <div class="section-badge">Bilateral Relations</div>
+            <h2>India's Key Partnerships</h2>
+            <p>Strategic relationships that define India's global standing</p>
+            <div class="tricolor-line"></div>
+        </div>
+        <div class="grid-3">
+            <a href="india-usa.html" class="card animate-fadeup" style="text-decoration:none">
+                <h3>🇺🇸 India – United States</h3>
+                <p>A comprehensive global strategic partnership spanning defense, technology, trade, and people-to-people ties.</p>
+                <span style="color:var(--saffron);font-weight:600;font-size:0.9rem;margin-top:12px;display:block">Learn More →</span>
+            </a>
+            <a href="india-china.html" class="card animate-fadeup" style="text-decoration:none">
+                <h3>🇨🇳 India – China</h3>
+                <p>Complex ties marked by border disputes, trade interdependence, and rivalry for Asian leadership.</p>
+                <span style="color:var(--saffron);font-weight:600;font-size:0.9rem;margin-top:12px;display:block">Learn More →</span>
+            </a>
+            <a href="india-russia.html" class="card animate-fadeup" style="text-decoration:none">
+                <h3>🇷🇺 India – Russia</h3>
+                <p>A time-tested strategic partnership built on defense cooperation, energy ties, and Cold War-era trust.</p>
+                <span style="color:var(--saffron);font-weight:600;font-size:0.9rem;margin-top:12px;display:block">Learn More →</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <div class="tricolor-strip"></div>
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>About</h4>
+                <p style="opacity:0.7;font-size:0.9rem;line-height:1.7">An academic resource on India's foreign policy, diplomatic principles, and global relations from 1947 to 2026.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <a href="overview.html">Overview</a>
+                <a href="evolution.html">Evolution</a>
+                <a href="timeline.html">Timeline</a>
+                <a href="principles.html">Key Principles</a>
+            </div>
+            <div class="footer-col">
+                <h4>Relations</h4>
+                <a href="india-usa.html">India–USA</a>
+                <a href="india-china.html">India–China</a>
+                <a href="india-russia.html">India–Russia</a>
+                <a href="india-neighbourhood.html">Neighbourhood</a>
+            </div>
+            <div class="footer-col">
+                <h4>Resources</h4>
+                <a href="personalities.html">Personalities</a>
+                <a href="case-studies.html">Case Studies</a>
+                <a href="current-affairs.html">Current Affairs</a>
+                <a href="references.html">References</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Indian Foreign Policy: Principles & Global Relations. Academic Resource.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

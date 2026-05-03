@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Map - Indian Foreign Policy</title>
+    <meta name="description" content="Interactive world map showing India's diplomatic relations and partnerships globally.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <div id="scroll-progress"></div>
+    <div id="loader"><div class="loader-chakra"></div><p class="loader-text">Loading...</p></div>
+    <nav class="navbar">
+        <a href="index.html" class="nav-brand"><div class="brand-icon">IFP</div><span>Indian Foreign Policy</span></a>
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Home</a><a href="overview.html">Overview</a><a href="evolution.html">Evolution</a><a href="timeline.html">Timeline</a><a href="principles.html">Principles</a>
+            <div class="nav-dropdown"><a href="#">Relations <i class="fas fa-chevron-down" style="font-size:0.7rem;margin-left:4px"></i></a><div class="dropdown-menu"><a href="india-usa.html">India–USA</a><a href="india-china.html">India–China</a><a href="india-russia.html">India–Russia</a><a href="india-neighbourhood.html">Neighbourhood</a></div></div>
+            <a href="global-organizations.html">Organizations</a><a href="world-map.html" class="active">World Map</a>
+            <div class="nav-dropdown"><a href="#">More <i class="fas fa-chevron-down" style="font-size:0.7rem;margin-left:4px"></i></a><div class="dropdown-menu"><a href="personalities.html">Personalities</a><a href="case-studies.html">Case Studies</a><a href="current-affairs.html">Current Affairs</a><a href="references.html">References</a></div></div>
+        </div>
+        <div style="display:flex;align-items:center;gap:12px"><button class="theme-toggle" onclick="toggleTheme()"><i class="fas fa-moon"></i></button><button class="hamburger" onclick="toggleMobile()"><span></span><span></span><span></span></button></div>
+    </nav>
+
+    <div class="page-header">
+        <div class="breadcrumb"><a href="index.html">Home</a> / <span>World Map</span></div>
+        <h1><i class="fas fa-globe"></i> India's Global Diplomatic Network</h1>
+        <p>Explore India's relations across the world — click on regions to learn more</p>
+    </div>
+
+    <section class="section">
+        <div class="map-container animate-fadeup" id="mapContainer">
+            <div id="mapTooltip" style="position:absolute;background:var(--bg-card);border:1px solid var(--border-color);padding:12px 18px;border-radius:10px;box-shadow:var(--shadow-lg);font-size:0.88rem;pointer-events:none;opacity:0;transition:opacity 0.2s;z-index:10"></div>
+            <svg viewBox="0 0 1000 500" class="map-svg" id="worldMap" style="width:100%;height:auto">
+                <!-- Simplified World Map Regions -->
+                <!-- North America -->
+                <path d="M150,80 L250,60 L280,100 L300,140 L280,180 L240,200 L200,190 L160,160 L130,120 Z" fill="#4a90d9" data-region="North America" data-info="USA is India's largest trading partner. Strategic partnership includes QUAD, iCET, and defense cooperation." data-link="india-usa.html" style="cursor:pointer"/>
+                <!-- South America -->
+                <path d="M220,240 L280,220 L300,260 L310,320 L290,380 L260,400 L230,380 L210,320 L200,280 Z" fill="#6ab04c" data-region="South America" data-info="Growing ties with Brazil (BRICS partner), Argentina, Chile. Focus on trade, energy, and South-South cooperation."/>
+                <!-- Europe -->
+                <path d="M420,60 L520,50 L540,80 L530,120 L500,140 L460,130 L430,110 L410,90 Z" fill="#7c5cbf" data-region="Europe" data-info="Strong ties with France, Germany, UK. EU is a major trade partner. India-EU FTA negotiations ongoing."/>
+                <!-- Russia -->
+                <path d="M540,30 L780,20 L820,60 L800,100 L720,110 L640,100 L560,80 L530,50 Z" fill="#e74c3c" data-region="Russia" data-info="Time-tested Special & Privileged Strategic Partnership. Largest defense supplier. Key energy partner." data-link="india-russia.html" style="cursor:pointer"/>
+                <!-- Africa -->
+                <path d="M440,180 L520,170 L540,220 L550,300 L530,360 L490,380 L450,350 L430,280 L420,220 Z" fill="#f39c12" data-region="Africa" data-info="India-Africa partnership growing. Focus on capacity building, solar energy, digital infrastructure, and trade. African Union included in G20 under India's presidency."/>
+                <!-- Middle East -->
+                <path d="M530,130 L590,120 L610,160 L600,200 L570,210 L540,190 L530,160 Z" fill="#e67e22" data-region="Middle East" data-info="Critical for energy security. Strong ties with UAE, Saudi Arabia, Israel. I2U2 grouping (India, Israel, UAE, US). 9 million Indian diaspora."/>
+                <!-- Central Asia -->
+                <path d="M590,70 L680,60 L700,90 L690,120 L640,130 L600,110 Z" fill="#1abc9c" data-region="Central Asia" data-info="India engages via SCO. Connect Central Asia policy. Interest in energy resources, connectivity, and counter-terrorism."/>
+                <!-- South Asia / India -->
+                <path d="M620,150 L680,140 L710,180 L700,230 L670,250 L640,240 L620,200 L610,170 Z" fill="#FF9933" data-region="India" data-info="Republic of India — the world's largest democracy and a rising global power." style="filter:drop-shadow(0 0 8px rgba(255,153,51,0.5))"/>
+                <!-- China -->
+                <path d="M700,80 L800,70 L830,120 L810,160 L760,170 L720,150 L700,120 Z" fill="#e74c3c" data-region="China" data-info="Complex relationship. Largest goods trading partner but border disputes, strategic rivalry, and competition for regional influence." data-link="india-china.html" style="cursor:pointer"/>
+                <!-- Southeast Asia -->
+                <path d="M720,180 L790,170 L820,210 L810,260 L770,270 L740,250 L720,220 Z" fill="#2ecc71" data-region="Southeast Asia" data-info="Act East Policy focus. Strong ties with ASEAN. Partnerships with Vietnam, Indonesia, Singapore, Japan. Maritime cooperation in Indo-Pacific."/>
+                <!-- Japan & East Asia -->
+                <path d="M830,80 L870,70 L890,100 L880,130 L850,140 L830,120 Z" fill="#3498db" data-region="Japan & East Asia" data-info="Special Strategic and Global Partnership with Japan. QUAD partner. Key investor. Bullet train project. Republic of Korea partnership growing."/>
+                <!-- Oceania -->
+                <path d="M800,300 L880,280 L920,320 L900,370 L850,380 L810,350 L790,330 Z" fill="#9b59b6" data-region="Oceania" data-info="Comprehensive Strategic Partnership with Australia. QUAD partner. Growing ties with Pacific Island nations. Focus on maritime security."/>
+            </svg>
+            <div class="map-legend">
+                <div class="legend-item"><div class="legend-dot" style="background:var(--saffron)"></div>India</div>
+                <div class="legend-item"><div class="legend-dot" style="background:#4a90d9"></div>Strategic Partners</div>
+                <div class="legend-item"><div class="legend-dot" style="background:#e74c3c"></div>Complex Relations</div>
+                <div class="legend-item"><div class="legend-dot" style="background:#2ecc71"></div>Growing Partnerships</div>
+                <div class="legend-item"><div class="legend-dot" style="background:#f39c12"></div>Development Partners</div>
+            </div>
+        </div>
+
+        <!-- Region Info Panel -->
+        <div id="regionInfo" class="card animate-fadeup" style="margin-top:30px;padding:36px;display:none">
+            <h3 id="regionTitle" style="margin-bottom:12px"></h3>
+            <p id="regionDesc" style="color:var(--text-secondary)"></p>
+            <a id="regionLink" href="#" class="btn btn-primary" style="margin-top:16px;display:none"><i class="fas fa-arrow-right"></i> Learn More</a>
+        </div>
+
+        <!-- Key Stats -->
+        <div class="stats-row animate-fadeup" style="margin-top:40px">
+            <div class="stat-item"><div class="stat-number" data-count="193" data-suffix="">0</div><div class="stat-label">Diplomatic Relations</div></div>
+            <div class="stat-item"><div class="stat-number" data-count="162" data-suffix="">0</div><div class="stat-label">Missions Abroad</div></div>
+            <div class="stat-item"><div class="stat-number" data-count="32" data-suffix="M">0</div><div class="stat-label">Indian Diaspora</div></div>
+            <div class="stat-item"><div class="stat-number" data-count="7" data-suffix="">0</div><div class="stat-label">Continents Covered</div></div>
+        </div>
+    </section>
+
+    <div class="tricolor-strip"></div>
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-col"><h4>About</h4><p style="opacity:0.7;font-size:0.9rem">Academic resource on India's foreign policy.</p></div>
+            <div class="footer-col"><h4>Quick Links</h4><a href="overview.html">Overview</a><a href="evolution.html">Evolution</a><a href="timeline.html">Timeline</a><a href="principles.html">Principles</a></div>
+            <div class="footer-col"><h4>Relations</h4><a href="india-usa.html">India–USA</a><a href="india-china.html">India–China</a><a href="india-russia.html">India–Russia</a><a href="india-neighbourhood.html">Neighbourhood</a></div>
+            <div class="footer-col"><h4>Resources</h4><a href="personalities.html">Personalities</a><a href="case-studies.html">Case Studies</a><a href="current-affairs.html">Current Affairs</a><a href="references.html">References</a></div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2026 Indian Foreign Policy: Principles & Global Relations.</p></div>
+    </footer>
+    <script src="js/main.js"></script>
+    <script>
+        // Map interactivity
+        document.querySelectorAll('#worldMap path').forEach(path => {
+            path.addEventListener('mouseenter', (e) => {
+                const tooltip = document.getElementById('mapTooltip');
+                tooltip.textContent = e.target.dataset.region;
+                tooltip.style.opacity = '1';
+                path.style.opacity = '0.7';
+                path.style.filter = 'brightness(1.2)';
+            });
+            path.addEventListener('mousemove', (e) => {
+                const tooltip = document.getElementById('mapTooltip');
+                const rect = document.getElementById('mapContainer').getBoundingClientRect();
+                tooltip.style.left = (e.clientX - rect.left + 15) + 'px';
+                tooltip.style.top = (e.clientY - rect.top - 40) + 'px';
+            });
+            path.addEventListener('mouseleave', (e) => {
+                document.getElementById('mapTooltip').style.opacity = '0';
+                path.style.opacity = '1';
+                path.style.filter = 'none';
+            });
+            path.addEventListener('click', (e) => {
+                const info = document.getElementById('regionInfo');
+                const link = document.getElementById('regionLink');
+                document.getElementById('regionTitle').textContent = e.target.dataset.region;
+                document.getElementById('regionDesc').textContent = e.target.dataset.info;
+                info.style.display = 'block';
+                if (e.target.dataset.link) {
+                    link.style.display = 'inline-flex';
+                    link.href = e.target.dataset.link;
+                } else {
+                    link.style.display = 'none';
+                }
+                info.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            });
+        });
+    </script>
+</body>
+</html>

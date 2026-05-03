@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timeline - Indian Foreign Policy</title>
+    <meta name="description" content="Interactive timeline of major events in Indian foreign policy since independence.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <div id="scroll-progress"></div>
+    <div id="loader"><div class="loader-chakra"></div><p class="loader-text">Loading...</p></div>
+    <nav class="navbar">
+        <a href="index.html" class="nav-brand"><div class="brand-icon">IFP</div><span>Indian Foreign Policy</span></a>
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Home</a><a href="overview.html">Overview</a><a href="evolution.html">Evolution</a><a href="timeline.html" class="active">Timeline</a><a href="principles.html">Principles</a>
+            <div class="nav-dropdown"><a href="#">Relations <i class="fas fa-chevron-down" style="font-size:0.7rem;margin-left:4px"></i></a><div class="dropdown-menu"><a href="india-usa.html">India–USA</a><a href="india-china.html">India–China</a><a href="india-russia.html">India–Russia</a><a href="india-neighbourhood.html">Neighbourhood</a></div></div>
+            <a href="global-organizations.html">Organizations</a><a href="world-map.html">World Map</a>
+            <div class="nav-dropdown"><a href="#">More <i class="fas fa-chevron-down" style="font-size:0.7rem;margin-left:4px"></i></a><div class="dropdown-menu"><a href="personalities.html">Personalities</a><a href="case-studies.html">Case Studies</a><a href="current-affairs.html">Current Affairs</a><a href="references.html">References</a></div></div>
+        </div>
+        <div style="display:flex;align-items:center;gap:12px"><button class="theme-toggle" onclick="toggleTheme()"><i class="fas fa-moon"></i></button><button class="hamburger" onclick="toggleMobile()"><span></span><span></span><span></span></button></div>
+    </nav>
+
+    <div class="page-header">
+        <div class="breadcrumb"><a href="index.html">Home</a> / <span>Timeline</span></div>
+        <h1><i class="fas fa-clock"></i> Interactive Timeline</h1>
+        <p>Major events that shaped India's foreign policy since 1947</p>
+    </div>
+
+    <section class="section">
+        <!-- Filter Buttons -->
+        <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:40px" class="animate-fadeup">
+            <button class="tab-btn active" onclick="filterTimeline('all')">All Events</button>
+            <button class="tab-btn" onclick="filterTimeline('war')">Wars & Conflicts</button>
+            <button class="tab-btn" onclick="filterTimeline('diplomacy')">Diplomacy</button>
+            <button class="tab-btn" onclick="filterTimeline('nuclear')">Nuclear</button>
+        </div>
+
+        <div class="timeline" id="timeline">
+            <div class="timeline-item animate-fadeup" data-category="diplomacy">
+                <span class="timeline-year">1947</span>
+                <h3>Independence & Partition</h3>
+                <p style="color:var(--text-secondary);margin-top:8px">India gains independence. Nehru becomes PM and shapes the initial contours of Indian foreign policy based on idealism, anti-colonialism, and non-alignment.</p>
+            </div>
+            <div class="timeline-item animate-fadeup" data-category="diplomacy">
+                <span class="timeline-year">1954</span>
+                <h3>Panchsheel Agreement</h3>
+                <p style="color:var(--text-secondary);margin-top:8px">India and China sign the Five Principles of Peaceful Coexistence — mutual respect, non-aggression, non-interference, equality, and peaceful coexistence.</p>
+            </div>
+            <div class="timeline-item animate-fadeup" data-category="diplomacy">
+                <span class="timeline-year">1955</span>
+                <h3>Bandung Conference</h3>
+                <p style="color:var(--text-secondary);margin-top:8px">India plays a key role at the Asian-African Conference in Indonesia, laying the groundwork for the Non-Aligned Movement.</p>
+            </div>
+            <div class="timeline-item animate-fadeup" data-category="war">
+                <span class="timeline-year">1962</span>
+                <h3>Indo-China War</h3>
+                <p style="color:var(--text-secondary);margin-top:8px">China's surprise attack shatters the "Hindi-Chini Bhai Bhai" spirit. India suffers a military defeat, prompting major defense reforms and a shift toward realism.</p>
+            </div>
+            <div class="timeline-item animate-fadeup" data-category="war">
+                <span class="timeline-year">1965</span>
+                <h3>Indo-Pak War</h3>
+                <p style="color:var(--text-secondary);margin-top:8px">Pakistan's Operation Gibraltar triggers war over Kashmir. The Tashkent Agreement (1966) restores the status quo ante.</p>
+            </div>
+            <div class="timeline-item animate-fadeup" data-category="war">
+                <span class="timeline-year">1971</span>
+                <h3>Bangladesh Liberation War</h3>
+                <p style="color:var(--text-secondary);margin-top:8px">India's decisive military intervention leads to the creation of Bangladesh. The Shimla Agreement (1972) establishes bilateral resolution of disputes with Pakistan.</p>
+            </div>
+            <div class="timeline-item animate-fadeup" data-category="nuclear">
+                <span class="timeline-year">1974</span>
+                <h3>Smiling Buddha — Nuclear Test</h3>
+                <p style="color:var(--text-secondary);margin-top:8px">India conducts its first nuclear test at Pokhran, Rajasthan, calling it a "peaceful nuclear explosion." It demonstrates India's nuclear capabilities.</p>
+            </div>
+            <div class="timeline-item animate-fadeup" data-category="diplomacy">
+                <span class="timeline-year">1991</span>
+                <h3>Economic Liberalization</h3>
+                <p style="color:var(--text-secondary);margin-top:8px">PM Narasimha Rao initiates sweeping economic reforms, opening India to the world and fundamentally reshaping its foreign policy approach toward economic diplomacy.</p>
+            </div>
+            <div class="timeline-item animate-fadeup" data-category="nuclear">
+                <span class="timeline-year">1998</span>
+                <h3>Pokhran-II Nuclear Tests</h3>
+                <p style="color:var(--text-secondary);margin-top:8px">Under PM Vajpayee, India conducts five nuclear tests, declaring itself a nuclear weapons state. Faces international sanctions but gains strategic credibility.</p>
+            </div>
+            <div class="timeline-item animate-fadeup" data-category="war">
+                <span class="timeline-year">1999</span>
+                <h3>Kargil War</h3>
+                <p style="color:var(--text-secondary);margin-top:8px">Pakistani infiltration into Kargil leads to intense conflict. India recaptures all positions, demonstrating military resolve under nuclear overhang.</p>
+            </div>
+            <div class="timeline-item animate-fadeup" data-category="diplomacy">
+                <span class="timeline-year">2008</span>
+                <h3>Indo-US Nuclear Deal</h3>
+                <p style="color:var(--text-secondary);margin-top:8px">The landmark civil nuclear agreement opens a new chapter in US-India relations, granting India access to civilian nuclear technology and fuel.</p>
+            </div>
+            <div class="timeline-item animate-fadeup" data-category="war">
+                <span class="timeline-year">2017</span>
+                <h3>Doklam Standoff</h3>
+                <p style="color:var(--text-secondary);margin-top:8px">A 73-day military standoff between India and China at the tri-junction near Bhutan. Resolved diplomatically, but underscored border tensions.</p>
+            </div>
+            <div class="timeline-item animate-fadeup" data-category="war">
+                <span class="timeline-year">2019</span>
+                <h3>Balakot Airstrikes</h3>
+                <p style="color:var(--text-secondary);margin-top:8px">India conducts airstrikes on terror camp in Pakistan's Balakot after the Pulwama attack. Marks India's shift toward preemptive counter-terror action.</p>
+            </div>
+            <div class="timeline-item animate-fadeup" data-category="war">
+                <span class="timeline-year">2020</span>
+                <h3>Galwan Valley Clash</h3>
+                <p style="color:var(--text-secondary);margin-top:8px">Deadly border clash with China in Ladakh — the first combat fatalities on the LAC since 1975. Triggers massive Indian military buildup along the border.</p>
+            </div>
+            <div class="timeline-item animate-fadeup" data-category="diplomacy">
+                <span class="timeline-year">2023</span>
+                <h3>India's G20 Presidency</h3>
+                <p style="color:var(--text-secondary);margin-top:8px">India leads the G20 with "One Earth, One Family, One Future." Successfully hosts the Delhi Summit and includes the African Union as a permanent member.</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="tricolor-strip"></div>
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-col"><h4>About</h4><p style="opacity:0.7;font-size:0.9rem">Academic resource on India's foreign policy and global relations.</p></div>
+            <div class="footer-col"><h4>Quick Links</h4><a href="overview.html">Overview</a><a href="evolution.html">Evolution</a><a href="timeline.html">Timeline</a><a href="principles.html">Principles</a></div>
+            <div class="footer-col"><h4>Relations</h4><a href="india-usa.html">India–USA</a><a href="india-china.html">India–China</a><a href="india-russia.html">India–Russia</a><a href="india-neighbourhood.html">Neighbourhood</a></div>
+            <div class="footer-col"><h4>Resources</h4><a href="personalities.html">Personalities</a><a href="case-studies.html">Case Studies</a><a href="current-affairs.html">Current Affairs</a><a href="references.html">References</a></div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2026 Indian Foreign Policy: Principles & Global Relations.</p></div>
+    </footer>
+    <script src="js/main.js"></script>
+    <script>
+        function filterTimeline(cat) {
+            document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+            event.target.classList.add('active');
+            document.querySelectorAll('.timeline-item').forEach(item => {
+                if (cat === 'all' || item.dataset.category === cat) {
+                    item.style.display = 'block';
+                    item.style.animation = 'fadeUp 0.5s ease forwards';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        }
+    </script>
+</body>
+</html>
